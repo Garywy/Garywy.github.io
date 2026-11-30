@@ -6,8 +6,27 @@
     <description>Recent content on Gary&#39;s House</description>
     <generator>Hugo -- 0.141.0</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:50:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:21:59 +0000</lastBuildDate>
     <atom:link href="https://garyforreal.me/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[2026.11.30. Global News Roundup]</title>
+      <link>https://garyforreal.me/en/posts/news/daily-news-summary-20261130/</link>
+      <pubDate>Mon, 30 Nov 2026 13:21:59 +0000</pubDate>
+      <guid>https://garyforreal.me/en/posts/news/daily-news-summary-20261130/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Weekly Paper Notes - 2026-11-29</title>
+      <link>https://garyforreal.me/en/posts/paper/paper-2026-11-29-weekly/</link>
+      <pubDate>Sun, 29 Nov 2026 22:04:16 +0000</pubDate>
+      <guid>https://garyforreal.me/en/posts/paper/paper-2026-11-29-weekly/</guid>
+      <description>&lt;h1 id=&#34;weekly-paper-notes&#34;&gt;Weekly Paper Notes&lt;/h1&gt;
+&lt;h2 id=&#34;-multilingual&#34;&gt;🔍 multilingual&lt;/h2&gt;
+&lt;h3 id=&#34;personafactory-stylistic-user-prompt-augmentation-with-synthetic-persona-bankhttpsarxivorgabs261134785v1&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2611.34785v1&#34;&gt;PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bich Ngoc Doan, Hanna Yukhymenko, Imanol Schlag
+&lt;strong&gt;Venue:&lt;/strong&gt; arXiv (2026)&lt;/p&gt;
+&lt;p&gt;Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their point of view, producing a bank of over 740000 structured synthetic personas detailing their background and communication behaviors, and a corpus of roughly 1.24 million persona-styled synthetic conversations spanning 85 languages. We evaluate the effect of personal features on style adoption and intent preservation, using an LLM-judge and heuristic metrics to assess augmentation fidelity together with the downstream impact on assistant persona control through training data. Results show that our structured, attribute-based style representation enables per-axis control and better intent preservation at comparable style fidelity than free-text persona descriptions used in existing methods. A human expert evaluation found the augmented conversations plausible, with favorable ratings for intent preservation, style naturalness, and multilingual authenticity. Finally, PersonaFactory conversations achieve comparable performance to original training data on capability benchmarks, are preferred on real user prompts at equal reply length, and adapt their reply style more closely to users without explicit steering.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[2026.11.29. Global News Roundup]</title>
       <link>https://garyforreal.me/en/posts/news/daily-news-summary-20261129/</link>
